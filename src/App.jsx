@@ -1,13 +1,16 @@
 import { useState } from 'react'
 import './App.css'
-import Component1 from './Component1'
+import LoginForm from './components/Hero'
+import Headers from './components/Headers'
+import Home from './pages/Home'
 function App() {
 
 
   return (
     <>
       <div>
-        <Component1>HELLO THERE HOW ARE YOU</Component1>
+        <Headers />
+        <Home />
       </div >
     </>
   )
