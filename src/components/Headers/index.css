@@ -38,7 +38,6 @@
 }
 
 .navigation {
-    background-color: aqua;
     height: 40px;
     text-align: center;
     background-color: #071525;
@@ -59,5 +58,5 @@ hr {
 }
 
 nav :hover {
-    color: rgb(154, 159, 16);
+    color: #c9a45c;
 }
